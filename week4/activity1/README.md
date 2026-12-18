@@ -1,6 +1,6 @@
 # World happiness across 20 countries
 
-These three charts use the 20 countries in [world_happiness_dataset.csv](world_happiness_dataset.csv). Each country counts equally in the averages and correlations.
+These three charts use the 20 countries in [world_happiness_dataset.csv](world_happiness_dataset.csv). 
 
 ## 1. Which countries scored highest and lowest?
 
@@ -20,14 +20,3 @@ GDP per capita showed almost no linear relationship with happiness in this sampl
 
 ![Heatmap of Pearson correlations among seven variables. Blue indicates positive correlations, red indicates negative correlations and white indicates values near zero.](03_correlations.png)
 
-Pearson’s *r* measures linear relationships on a scale from −1 to +1. These correlations describe the 20 countries in this dataset and cannot establish cause and effect.
-
-## Recreate the charts
-
-[happiness.py](happiness.py) uses pandas to read the CSV and Matplotlib to draw the charts. From the `activity1` folder, run the script with the course’s Python environment.
-
-```bash
-../../.venv/bin/python happiness.py
-```
-
-The script saves all three PNGs beside this README. Keep the images in the same folder so they appear in the Markdown preview.
