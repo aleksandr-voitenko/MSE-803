@@ -1,4 +1,4 @@
-# World happiness across 20 countries
+# World happiness
 
 These three charts use the 20 countries in [world_happiness_dataset.csv](world_happiness_dataset.csv). 
 
